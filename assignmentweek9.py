@@ -30,4 +30,5 @@ access_log = [
      "[HIGH] 19:35:00 | Vault | Motion sensor triggered.",
      "[MED] 20:00:00 | Parking Garage | Gate malfunction."
 ]
+print(audit_access(access_log,'MED'))
 print(audit_access(access_log,'HIGH'))
